@@ -9,7 +9,7 @@
 
 ## Streak Stats
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=octocat&theme=synthwave)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zihad868&theme=synthwave)
 
 
 ## Reach Me Out
