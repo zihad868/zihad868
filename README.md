@@ -13,16 +13,10 @@ Backend Developer with nearly 2 years of experience building scalable REST APIs,
 - 🌱 Exploring AI & LLMs
 - 📫 Email: zihadh868@gmail.com
 
-## 🛠️ Tech Stack
+## 🛠️ Streak Stats
 
 <p align="center"> <img src="https://streak-stats.demolab.com/?user=zihad868&theme=synthwave" alt="GitHub Streak" /> </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zihad868&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-streak-stats.demolab.com/?user=zihad868&theme=tokyonight&hide_border=true" height="160" />
-</p>
 
 ## 🤝 Connect With Me
 
